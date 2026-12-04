@@ -12,9 +12,9 @@
 
 “The AI task is to identify a source-backed challenge to the DCF and explain the operating mechanism. Here is the exact prompt and the model reply. The response identifies an NVIDIA annual filing discussion of export controls, inventory, and supply charges. It proposes a possible gross-margin effect. The app checks that the filing ID is valid and the quote matches the stored source. Then the analyst checks the inference and decides whether to accept it.
 
-“I checked the discussion against the later eligible quarterly filing. That filing identifies a historical charge that affected gross margin. I still need to distinguish a specific charge from a recurring margin assumption, and the low case already includes a separate supply charge.”
+“I checked the quarterly filing and accepted the explanation as a paper-review risk. The filing confirms that a past H20 charge affected gross margin. I kept our forecast margins as modeled because one historical charge does not show it will recur. The bear case already lowers gross margins and includes a separate one-time ten-billion-dollar operating charge below gross profit. Applying another haircut for the same modeled charge would count it twice.”
 
-[After student review, state your own accept, correct, or reject decision and the exact reason. Show the app's decision on a rejected quote or point to the corresponding test.]
+[Show the rejected-quote test and the student disposition.]
 
 ### 2:10 · Open the original prediction permalink and validation record
 

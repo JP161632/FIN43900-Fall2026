@@ -4,11 +4,11 @@ The three read-aloud scripts are rehearsal drafts. Bracketed cues identify the l
 
 ## Before the final take
 
-The locked prediction and paired result are complete. The weight ceiling rose from 6.72% to 13.44%, and final admissible weight stayed at 0%. Review the manual filing inference and give your own disposition before recording.
+The locked prediction and paired result are complete. The weight ceiling rose from 6.72% to 13.44%, and final admissible weight stayed at 0%. Your filing-evidence disposition is recorded and in the Video 1 script.
 
 GitHub login and admin access to the course submission fork were verified. The fork is public. Keep personal details and private Edition A notes outside the repository.
 
-The assignment names Purdue GenAI Studio as the primary route and explicitly allows a documented manual protocol if the API fails. The live route was unavailable in this session because it had no Purdue API configuration. The manual run already has the exact prompt and verbatim output and passed the app's quote check. The student review of its inference still needs to be added.
+The assignment names Purdue GenAI Studio as the primary route and explicitly allows a documented manual protocol if the API fails. The live route was unavailable in this session because it had no Purdue API configuration. The manual run already has the exact prompt and verbatim output and passed the app's quote check. Your review accepts the mechanism for paper review and retains the modeled margins.
 
 ## Rehearse
 
