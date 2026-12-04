@@ -1,0 +1,27 @@
+# Video 1 · How I built it with AI
+
+**Target** 4–5 minutes. **Maximum** 6 minutes. Read the passages aloud. Screen cues and bracketed prompts are preparation notes.
+
+### 0:00 · Open on the app or README
+
+“I used ChatGPT to help plan, implement, document, and test the capstone, and to generate the recorded manual filing review. The app also supports Purdue GenAI Studio. I reviewed the evidence and own the analysis and decision. This project is for education and does not provide investment advice.
+
+“The decision is whether to admit NVIDIA to a paper portfolio and at what weight. I began with my earlier valuation and portfolio work. The valuation supplied a range of per-share values. The portfolio work supplied a method for comparing risk across weights. The important change was to connect them. The bear valuation now gives the portfolio a price shock and a starting point for an explicit position limit.”
+
+### 0:55 · Open the manual review and source
+
+“The AI task is to identify a source-backed challenge to the DCF and explain the operating mechanism. Here is the exact prompt and the model reply. The response identifies an NVIDIA annual filing discussion of export controls, inventory, and supply charges. It proposes a possible gross-margin effect. The app checks that the filing ID is valid and the quote matches the stored source. Then the analyst checks the inference and decides whether to accept it.
+
+“I checked the discussion against the later eligible quarterly filing. That filing identifies a historical charge that affected gross margin. I still need to distinguish a specific charge from a recurring margin assumption, and the low case already includes a separate supply charge.”
+
+[After student review, state your own accept, correct, or reject decision and the exact reason. Show the app's decision on a rejected quote or point to the corresponding test.]
+
+### 2:10 · Open the original prediction permalink and validation record
+
+[Add after the lock. Read one sentence describing the input and your AI-off prediction. Show the GitHub permalink. Read one sentence explaining the actual result, whether the action moved, and what the difference taught you. Use the exact recorded units.]
+
+[Add your genuine Edition A to B comparison if available. Otherwise give the date and provenance of the first available decision framing and state the current decision without implying a pre-AI baseline.]
+
+### 3:35 · Close on the app
+
+“The app puts the price gate, stress limit, and filing evidence next to each other. At the historical close, the price fails the valuation test even if I accept the filing inference. That is an example of why I made the model's evidence a separate condition. For the next review I would recheck the valuation inputs and look for evidence that the shock and risk budget are appropriate before relying on the sizing decision.”

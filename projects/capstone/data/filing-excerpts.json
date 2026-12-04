@@ -1,0 +1,14 @@
+{
+  "FY26-K-export": {
+    "source": "NVIDIA FY2026 Form 10-K, Item 1A",
+    "filed": "2026-02-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "excerpt": "Reduced demand due to export controls has and could in the future lead to excess inventory or cause us to incur related supply charges."
+  },
+  "FY27-Q2-customer": {
+    "source": "NVIDIA Q2 FY2027 Form 10-Q, MD&A, Concentration of Revenue",
+    "filed": "2026-08-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+    "excerpt": "Our revenue is concentrated among a limited number of direct and indirect customers and this trend may continue."
+  }
+}

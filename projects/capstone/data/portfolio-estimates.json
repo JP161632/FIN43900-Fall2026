@@ -1,0 +1,80 @@
+{
+  "first_price_date": "2023-08-31",
+  "last_price_date": "2026-08-31",
+  "months": 36,
+  "sleeves": {
+    "NVDA": {
+      "return": 0.5782551891825697,
+      "volatility": 0.3850159873242743,
+      "reserve_eligible": false
+    },
+    "MSFT": {
+      "return": 0.193232758912426,
+      "volatility": 0.28661120357534386,
+      "reserve_eligible": false
+    },
+    "TSM": {
+      "return": 0.5688977558042485,
+      "volatility": 0.3136367864086521,
+      "reserve_eligible": false
+    },
+    "QCOM": {
+      "return": 0.2541681611054359,
+      "volatility": 0.47373706997051884,
+      "reserve_eligible": false
+    }
+  },
+  "correlation": [
+    [
+      1.0,
+      0.5349541848115913,
+      0.5514582494831838,
+      0.4085466954633927
+    ],
+    [
+      0.5349541848115913,
+      1.0,
+      0.0997750737636733,
+      0.38494724964515176
+    ],
+    [
+      0.5514582494831838,
+      0.0997750737636733,
+      1.0,
+      0.3597540514381334
+    ],
+    [
+      0.4085466954633927,
+      0.38494724964515176,
+      0.3597540514381334,
+      1.0
+    ]
+  ],
+  "original_csv_sha256": "f6d3e15f62efda6f28221339e9e973dbb78bdb4cee7f5c6ae39d8e23505c8389",
+  "sources": [
+    {
+      "ticker": "NVDA",
+      "download_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1630454400&period2=1790812800&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+      "retrieved_at_utc": "2026-10-22T17:37:16.737472+00:00",
+      "raw_sha256": "be377e73a67090583ef26d9411da590a835af38a6e2047108797f6fff5eb05f8"
+    },
+    {
+      "ticker": "MSFT",
+      "download_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1630454400&period2=1790812800&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+      "retrieved_at_utc": "2026-10-22T17:37:16.997718+00:00",
+      "raw_sha256": "8c4cb5ef8c4a2308e231718d17334ebf199ff6eebddca9b8a8da25c4060d16a2"
+    },
+    {
+      "ticker": "TSM",
+      "download_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?period1=1630454400&period2=1790812800&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+      "retrieved_at_utc": "2026-10-22T17:37:17.301909+00:00",
+      "raw_sha256": "a00fa16ce9f7b2d326b36a8a60fa11c08fffb86dc9feeb1b07a99ad25f12e9ac"
+    },
+    {
+      "ticker": "QCOM",
+      "download_url": "https://query1.finance.yahoo.com/v8/finance/chart/QCOM?period1=1630454400&period2=1790812800&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+      "retrieved_at_utc": "2026-10-22T17:37:17.564628+00:00",
+      "raw_sha256": "199f158f3b12d016c6359badd304a462af83d940e7258487c57dddc2dc058725"
+    }
+  ]
+}
