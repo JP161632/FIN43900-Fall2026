@@ -1,0 +1,57 @@
+{
+  "as_of": "2026-09-10",
+  "shocks": {
+    "NVDA": -0.7438618502510539,
+    "MSFT": -0.2,
+    "TSM": -0.3,
+    "QCOM": -0.25
+  },
+  "paper_candidate": {
+    "weights": {
+      "NVDA": 0.0,
+      "MSFT": 0.55,
+      "TSM": 0.45,
+      "QCOM": 0.0
+    },
+    "loss_contribution": {
+      "NVDA": 0.0,
+      "MSFT": 0.11000000000000001,
+      "TSM": 0.135,
+      "QCOM": 0.0
+    },
+    "portfolio_loss": 0.24500000000000002,
+    "largest_weight": 0.55
+  },
+  "equal_weight": {
+    "weights": {
+      "NVDA": 0.25,
+      "MSFT": 0.25,
+      "TSM": 0.25,
+      "QCOM": 0.25
+    },
+    "loss_contribution": {
+      "NVDA": 0.18596546256276347,
+      "MSFT": 0.05,
+      "TSM": 0.075,
+      "QCOM": 0.0625
+    },
+    "portfolio_loss": 0.3734654625627635,
+    "largest_weight": 0.25
+  },
+  "illustrative_40pct_cap": {
+    "weights": {
+      "NVDA": 0,
+      "MSFT": 0.4,
+      "TSM": 0.4,
+      "QCOM": 0.2
+    },
+    "loss_contribution": {
+      "NVDA": -0.0,
+      "MSFT": 0.08000000000000002,
+      "TSM": 0.12,
+      "QCOM": 0.05
+    },
+    "portfolio_loss": 0.25,
+    "largest_weight": 0.4
+  }
+}

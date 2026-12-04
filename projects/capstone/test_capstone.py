@@ -9,6 +9,7 @@ from streamlit.testing.v1 import AppTest
 
 from analysis import ROOT, downside_cap, evaluate, load_data
 from evidence_review import validate_review
+from joint_stress import joint_stress
 from vendor.valuation import dcf_cashflows
 
 
@@ -78,6 +79,18 @@ class CapstoneChecks(unittest.TestCase):
         self.assertEqual(app.subheader[0].value, "Defer NVDA paper admission")
         self.assertEqual(app.metric[0].value, "$218.36")
         self.assertEqual(app.metric[3].value, "0.0%")
+        self.assertEqual(app.subheader[-1].value, "Illustrative joint stress")
+
+    def test_joint_stress_and_concentration_tradeoff(self):
+        stress = joint_stress(evaluate())
+        self.assertAlmostEqual(stress["paper_candidate"]["portfolio_loss"], .55 * .20 + .45 * .30)
+        self.assertAlmostEqual(stress["equal_weight"]["portfolio_loss"], (.7438618502510539 + .20 + .30 + .25) / 4)
+        capped = stress["illustrative_40pct_cap"]
+        self.assertAlmostEqual(capped["portfolio_loss"], .40 * .20 + .40 * .30 + .20 * .25)
+        self.assertLess(capped["largest_weight"], stress["paper_candidate"]["largest_weight"])
+        self.assertGreater(capped["portfolio_loss"], stress["paper_candidate"]["portfolio_loss"])
+        with self.assertRaisesRegex(ValueError, "between 0% and 100%"):
+            joint_stress({**evaluate(), "bear_downside": 1.01})
 
     def test_recorded_manual_review_through_app(self):
         record_path = ROOT / "outputs" / "manual-ai-record.json"

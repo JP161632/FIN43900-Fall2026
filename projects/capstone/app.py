@@ -7,6 +7,7 @@ import streamlit as st
 
 from analysis import evaluate, load_data
 from evidence_review import build_prompt, review_filing, validate_review
+from joint_stress import joint_stress
 
 st.set_page_config(page_title="NVDA Committee Review", layout="wide")
 st.title("NVDA Committee Review")
@@ -93,5 +94,24 @@ else:
         f"**{reference['annualized_volatility']:.2%}**. NVDA-only stress loss "
         f"**{candidate['nvda_stress_loss']:.2%}** vs **{reference['nvda_stress_loss']:.2%}** of portfolio value."
     )
+    st.subheader("Illustrative joint stress")
+    joint = joint_stress(result)
+    shock_summary = " · ".join(f"{ticker} {shock:.1%}" for ticker, shock in joint["shocks"].items())
+    st.caption(f"Simultaneous shocks: {shock_summary}. Only the NVDA shock comes from the DCF.")
+    st.dataframe(
+        pd.DataFrame({
+            label: {
+                "Joint stress loss": joint[key]["portfolio_loss"],
+                "Largest position": joint[key]["largest_weight"],
+            }
+            for label, key in (
+                ("Paper candidate", "paper_candidate"),
+                ("Equal weight", "equal_weight"),
+                ("Illustrative 40% cap", "illustrative_40pct_cap"),
+            )
+        }).T.style.format("{:.2%}"),
+        width="stretch",
+    )
+    st.caption("The 40%-cap allocation is a fixed illustration. The 5% NVDA-only budget is separate.")
 st.caption("Education only. Historical estimates, no orders or capital deployment.")
 st.download_button("Download decision JSON", json.dumps(result, indent=2), "decision.json", "application/json")

@@ -29,6 +29,8 @@ For a cold run without an account, select **Manual response**, open **Exact prom
 
 ## How the pieces connect
 
+The app also shows a separate joint stress that applies the same shocks to the paper candidate, equal-weight reference, and a fixed 40%-cap illustration. From the capstone directory, run `python joint_stress.py` to reproduce the [saved sensitivity](outputs/joint-stress.json).
+
 The Project 1 DCF produces a low, base, and high equity value in USD per share. The low case divided by the reference price gives the NVDA-only stress shock. The optimizer uses the smaller of the 25% position cap and 5% loss budget divided by that shock, then adds the valuation and evidence gates. Project 2's full-investment grid compares the minimum estimated volatility candidate with equal weighting under the historical 10% annualized sample-mean screen. The full equal-weight vector is a benchmark and may violate the proposed stress mandate.
 
 See the [decision memo](docs/decision-memo.md), [validation and AI-use record](docs/validation-and-ai-use.md), and [source map](docs/valuation-source-map.md). The capstone's Project 2 inputs are derived estimates. The underlying vendor price histories stay with the source project. `python rebuild_portfolio_inputs.py` regenerates the snapshot when the sibling Project 2 checkout and its original data are available.

@@ -23,6 +23,8 @@ The low case implies a 74.39% NVDA-only price shock. A proposed 5% maximum portf
 
 ## Conditions for reconsideration
 
+In a separate joint stress, the paper candidate loses **24.50%** and equal weight loses **37.35%**. A fixed illustration with a 40% ceiling per name loses **25.00%** while reducing the largest weight from 55% to 40%. The comparison shows a concentration trade-off in one scenario. It supports adding portfolio-wide constraints and testing a broader set of scenarios before approval. [Joint stress results](../outputs/joint-stress.json)
+
 Reopen paper admission if a refreshed price is at or below the recalculated base entry ceiling, the filing evidence remains acceptable after a fresh review, and a feasible positive grid weight meets the approved loss and weight constraints. The filing review accepted the historical H20 charge as a gross-margin risk flag and retained the existing assumptions. Revisit the cash-flow forecast and stress severity if export restrictions, inventory, or supply charges diverge from the operating case. Suspend system use if the portfolio data boundary or valuation inputs fail validation. Before considering capital, require prospective out-of-sample evidence, execution and concentration constraints, and a multi-name stress.
 
 The valuation range is scenario-based. The NVDA stress is a single-name portfolio contribution with other assets held flat. The retrospective sample statistics reflect a narrow equity universe and later-retrieved adjusted histories. They supply neither executable return estimates nor a probability of the bear outcome.

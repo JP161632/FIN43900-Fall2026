@@ -14,7 +14,7 @@ This audit maps the actual evidence to the six criteria and identifies what must
 | Professional communication | 24/40 | 34/40 | The written package is usable. The three videos, transcripts, final manifest and accessibility evidence are still pending. |
 | **Total** | **330/400 (82.5%)** | **340/400 (85.0%)** | **An estimate with no grading cushion at 340.** |
 
-Complete the recording package first. For more cushion, the best remaining technical addition is one clearly labeled joint stress that compares the paper candidate and equal-weight benchmark, with explicit shocks and concentration assumptions. A corrected and fully accessible communication package could also raise the communication estimate from 34 to 40. Preserve the immutable locked exercise and the historical decision assumptions.
+The scores above are a conservative planning estimate after adding the joint stress. The app now compares the paper candidate, equal weight, and a fixed 40%-cap allocation under the same disclosed shock vector. That strengthens the finance and validation evidence without changing the historical decision or the locked exercise. The remaining work is the recording package and submission verification.
 
 | Criterion | Weight | Evidence checked | Gap to close |
 | --- | ---: | --- | --- |

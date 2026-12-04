@@ -18,6 +18,10 @@
 
 ### 3:10 · Reversal triggers and system vote
 
+[Scroll to Illustrative joint stress.]
+
+“When I shock all four names together, the paper candidate loses twenty-four point five percent and equal weight loses thirty-seven point three five percent. The fixed illustration with a forty percent cap lowers the largest holding from fifty-five to forty percent, with a twenty-five percent loss in this scenario. That is a trade-off I want the committee to see. Only the NVIDIA shock comes from the DCF. The other three are scenario assumptions.”
+
 “I would reopen paper admission if a refreshed price clears a recalculated entry ceiling, I can defend the filing inference, and a positive weight fits the approved limits. I would revise the system before approving it for committee use because the single-name stress holds other prices flat, and the estimates come from a small familiar historical sample. Before asking the committee to rely on the system, I would run a joint shock across the names, tighten the portfolio-wide concentration limits, and test the approach prospectively.”
 
 “I also tested a ten percent loss budget. The stress-only weight ceiling approximately doubled, while the entry test continued to require a zero admissible weight. Relaxing the risk limit alone would not reverse the vote at this price.”

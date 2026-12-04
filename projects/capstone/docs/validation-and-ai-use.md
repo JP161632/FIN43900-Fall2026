@@ -40,6 +40,22 @@ The student's original prediction was preserved verbatim in a [GitHub commit](ht
 
 The student predicted the stress-only ceiling would rise and that paper admission would remain deferred. Both matched the result. The 25% NVDA concentration cap did not bind. The price remained above the entry ceiling at $218.36 versus $94.87, and the filing review remained unaccepted in both runs. The price gate alone sufficed to block admission. The equal-weight benchmark still exceeded the doubled loss budget at an 18.60% shock loss. Reproduce with `python run_locked_scenario.py` from the capstone directory.
 
+## Joint stress sensitivity
+
+Run `python joint_stress.py` to reproduce the [saved output](../outputs/joint-stress.json). At fixed opening weights, each name's loss contribution is its weight times the absolute shock. All four shocks occur together, with no rebalancing during the scenario. The NVDA shock comes from the DCF bear case. The other shocks are analyst-selected illustrations, with no implied probabilities or estimated co-movement.
+
+| Shock vector | NVDA | MSFT | TSM | QCOM |
+| --- | ---: | ---: | ---: | ---: |
+| Simultaneous price changes | −74.39% | −20.00% | −30.00% | −25.00% |
+
+| Allocation | Largest name | Joint loss |
+| --- | ---: | ---: |
+| Paper candidate (0/55/45/0) | 55% | 24.50% |
+| Equal weight (25/25/25/25) | 25% | 37.35% |
+| Fixed 40%-cap illustration (0/40/40/20) | 40% | 25.00% |
+
+The candidate check is 0.55 × 20% + 0.45 × 30% = 24.50%. The fixed 40%-cap illustration reduces concentration while lifting loss by 0.50 percentage points in this stress. The app displays the common shock and the three results. The automated suite checks all three loss values and rejects a shock outside the supported loss range. This sensitivity leaves the original NVDA-only budget, locked exercise and committee votes intact. Approval still calls for an agreed concentration policy, broader stresses and prospective testing.
+
 ## AI review
 
 The app's API call is `evidence_review.py::review_filing`. The filing question asks a model to connect an issuer disclosure to a DCF driver and propose a human check. The software verifies provenance by matching an exact quote and source identifier. The human approval step checks whether the inference is warranted, and whether the analyst check is meaningful. Missing or invalid evidence blocks positive admission. The API key and model ID are set outside the repo. The response, precise prompt and model/date details are retained for the manual route.
