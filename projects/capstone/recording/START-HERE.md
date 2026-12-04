@@ -1,4 +1,4 @@
-﻿# Start here for capstone recording
+# Start here for capstone recording
 
 Read the quoted passages in each script aloud. Bracketed lines tell you what to show.
 
@@ -23,7 +23,7 @@ Turn on **screen, camera, and microphone**. Make a 15-second test and check that
 | --- | --- | --- |
 | **3 · Committee · 8 min max** | Start with the live app open and the sidebar budget at **5%**. | Read the two opening statements, give both votes, then scroll to **Illustrative joint stress**. [Read-aloud script](video-3-read-aloud.md) |
 | **1 · Build with AI · 6 min max** | Start on the app or README. | In the app, select **Manual response** and click **Load recorded manual review**. Explain your gross-margin check and show the locked prediction. [Read-aloud script](video-1-read-aloud.md) |
-| **2 · Technical · 10 min max** | Start in VS Code on the README. Open the second PowerShell terminal before recording. | Show the code, run the tests below, then switch to the app and show the manual route. [Read-aloud script](video-2-read-aloud.md) |
+| **2 · Technical · 10 min max** | In VS Code, press Ctrl+P, enter projects/capstone/README.md, and start recording on that page. | Follow the five numbered steps. The second terminal is used only when the script reaches the test. [Read-aloud script](video-2-read-aloud.md) |
 
 For Video 2, use a second PowerShell window so Streamlit keeps running.
 
