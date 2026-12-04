@@ -98,7 +98,7 @@ class CapstoneChecks(unittest.TestCase):
         app = AppTest.from_file(str(ROOT / "app.py")).run(timeout=20)
         app.radio[0].set_value("Manual response").run()
         app.text_area[0].set_value(record["raw"])
-        app.button[0].click().run()
+        next(button for button in app.button if button.label == "Validate pasted response").click().run()
         self.assertEqual(len(app.error), 0)
         app.checkbox[0].check().run()
         self.assertEqual(len(app.exception), 0)
@@ -108,10 +108,22 @@ class CapstoneChecks(unittest.TestCase):
         tampered = json.loads(record["raw"])
         tampered["quote"] = quote + " This unsupported sentence was added."
         app.text_area[0].set_value(json.dumps(tampered))
-        app.button[0].click().run()
+        next(button for button in app.button if button.label == "Validate pasted response").click().run()
         self.assertEqual(len(app.exception), 0)
         self.assertIn("Evidence rejected", app.error[0].value)
         self.assertEqual(len(app.checkbox), 0)
+
+    def test_reviewer_can_replay_locked_change_and_load_review(self):
+        app = AppTest.from_file(str(ROOT / "app.py")).run(timeout=20)
+        self.assertEqual(app.radio[0].value, "Manual response")
+        next(button for button in app.button if button.label == "Load recorded manual review").click().run()
+        self.assertEqual(len(app.error), 0)
+        self.assertEqual(len(app.checkbox), 1)
+        app.radio[1].set_value(.10).run()
+        self.assertEqual(len(app.exception), 0)
+        self.assertTrue(any("13.44%" in item.value for item in app.markdown))
+        self.assertEqual(app.metric[3].value, "0.0%")
+        self.assertEqual(app.subheader[0].value, "Defer NVDA paper admission")
 
 
 if __name__ == "__main__":

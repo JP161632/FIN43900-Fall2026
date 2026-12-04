@@ -25,7 +25,9 @@ Open the local URL printed by Streamlit. You should see the paper-admission deci
 
 For the live route, set the server's `GENAI_API_KEY` and `GENAI_MODEL` environment variables using the names in `.env.example`. The app reads environment variables at runtime. Use a model ID available to your Purdue account. Start Streamlit in that environment, then click **Run filing review**. [Purdue API setup](https://docs.rcac.purdue.edu/services/genai/api/)
 
-For a cold run without an account, select **Manual response**, open **Exact prompt**, and paste the model's unedited JSON reply. A recorded response is in [the manual evidence record](outputs/manual-ai-record.json). The app checks exact quotation, filing ID, and response fields. Read the filing and check the stated inference before accepting it. Evidence approval is session-local. Both a qualifying price and accepted evidence are required for a positive allocation.
+For a cold run without an account, select **Manual response** and click **Load recorded manual review**, or open **Paste a new response** for the exact prompt and a place to paste a model's unedited JSON reply. The recorded response is in [the manual evidence record](outputs/manual-ai-record.json). The app checks exact quotation, filing ID, and response fields. Read the filing and check the stated inference before accepting it. Evidence approval is session-local. Both a qualifying price and accepted evidence are required for a positive allocation.
+
+The sidebar's **NVDA stress budget** starts at 5%. Switch to 10% to replay the published changed-input sensitivity on screen, then switch back to 5% for the historical baseline.
 
 ## How the pieces connect
 

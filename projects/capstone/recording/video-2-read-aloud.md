@@ -34,6 +34,8 @@
 
 ### 5:20 · Switch to the running app
 
+[Optional replay: choose 10% under NVDA stress budget, show 13.44% before the gates and 0.0% admissible weight, then return to 5%. This is a replay of the already documented scenario.]
+
 “Here is the app at the historical baseline. It shows the price, entry ceiling, bear downside, and admissible weight. The candidate and equal-weight benchmark are visible underneath, and the JSON can be downloaded. The single-name shock holds the other stocks flat. The historical volatility estimates and benchmark explain this example, while the memo states the additional evidence needed for decision use.”
 
 “The separate joint stress multiplies each opening weight by its assumed loss and adds the four contributions. It shows twenty-four point five percent for the candidate and thirty-seven point three five percent for equal weight. The test suite checks those calculations and the fixed forty percent cap illustration.”
