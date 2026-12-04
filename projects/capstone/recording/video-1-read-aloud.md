@@ -12,13 +12,13 @@
 
 ### 0:55 · Open the manual review and source
 
-[SCREEN: Stay in the app. In the sidebar, select **Manual response** and click **Load recorded manual review**. Expand **Paste a new response** while you mention the exact prompt. Collapse it to show the saved reply and filing link. Keep the reply visible as you explain your judgment.]
+[SCREEN: Stay in the app. Select **Manual response** and click **Load recorded manual review**. Point to the **NVIDIA FY2026 Form 10-K** link and **Driver: gross margin** in the sidebar. Leave the review on screen for a few seconds while you read the first paragraph.]
 
-“The AI task is to identify a source-backed challenge to the DCF and explain the operating mechanism. Here is the exact prompt and the model reply. The response identifies an NVIDIA annual filing discussion of export controls, inventory, and supply charges. It proposes a possible gross-margin effect. The app checks that the filing ID is valid and the quote matches the stored source. Then the analyst checks the inference and decides whether to accept it.
+“I loaded the saved AI response. It points to NVIDIA's annual filing and identifies gross margin as the driver to check. The app verifies the filing ID and quote. I still have to decide whether the conclusion follows from the evidence. The validation record preserves the exact prompt and reply.”
+
+[SCREEN: Switch to [your written review](../docs/student-ai-disposition.md). Keep that full-width page visible while you read the next paragraph.]
 
 “I checked the quarterly filing and accepted the explanation as a paper-review risk. The filing confirms that a past H20 charge affected gross margin. I kept our forecast margins as modeled because one historical charge does not show it will recur. The bear case already lowers gross margins and includes a separate one-time ten-billion-dollar operating charge below gross profit. Applying another haircut for the same modeled charge would count it twice.”
-
-[SCREEN: Switch to [your review](../docs/student-ai-disposition.md) for the original wording. Then switch to the [AI guard and manual workflow rows](../docs/validation-and-ai-use.md#independent-tests-and-decision-consequences) to show the rejected-quote check.]
 
 ### 2:10 · Open the original prediction permalink and validation record
 
