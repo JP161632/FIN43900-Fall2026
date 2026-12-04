@@ -4,7 +4,7 @@
 
 ### 0:00 · Show README.md
 
-“I used ChatGPT to help write and test the application, document the inputs, and run the recorded manual filing review. The app also supports Purdue GenAI Studio. I reviewed and own the analysis and decision. This project is for education and does not provide investment advice.
+“I used ChatGPT to help write and test the application, document the inputs, and run the recorded manual filing review. For this project, I used the documented manual response. I reviewed and own the analysis and decision. This project is for education and does not provide investment advice.
 
 “The README starts from Python 3.13 and a pinned environment. It points to a visible JSON baseline for a reviewer who wants the result directly. The app computes the same baseline from two data inputs. One is the earlier DCF snapshot with its source map. The other is a set of portfolio estimates rebuilt from the earlier adjusted-price history.”
 
@@ -18,7 +18,7 @@
 
 ### 2:45 · Show evidence_review.py
 
-“The API function sends the exact prompt to Purdue GenAI Studio when configured. The manual route uses the same response validation. The code checks the response fields, filing identifier and exact quotation. The analyst checks whether the inference follows from the evidence. A verified quote can still support a weak conclusion, which is why there is a separate acceptance step.”
+“For the manual run, I used the saved prompt and loaded the recorded reply in the sidebar. The app validates the response before asking for an analyst decision. The code checks the response fields, filing identifier and exact quotation. The analyst checks whether the inference follows from the evidence. A verified quote can still support a weak conclusion, which is why there is a separate acceptance step.”
 
 ### 3:40 · Run the checks live
 

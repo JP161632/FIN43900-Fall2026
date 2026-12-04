@@ -4,7 +4,7 @@
 
 ### 0:00 · Live decision screen
 
-“I used ChatGPT to help build and test the analysis and review filing evidence. The app also supports Purdue GenAI Studio. I reviewed the evidence and own the analysis and decision. This project is for education and does not provide investment advice.
+“I used ChatGPT to help build and test the analysis and review filing evidence. For this project, I used the documented manual response. I reviewed the evidence and own the analysis and decision. This project is for education and does not provide investment advice.
 
 “I am asking for two votes. First, defer NVIDIA paper admission at the September tenth reference price and keep the admissible weight at zero. Second, revise the system before approving it for committee decision use. The proposed scope is a historical paper portfolio with a twelve- to twenty-four-month review horizon.”
 

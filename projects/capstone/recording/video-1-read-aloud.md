@@ -4,7 +4,7 @@
 
 ### 0:00 · Open on the app or README
 
-“I used ChatGPT to help plan, implement, document, and test the capstone, and to generate the recorded manual filing review. The app also supports Purdue GenAI Studio. I reviewed the evidence and own the analysis and decision. This project is for education and does not provide investment advice.
+“I used ChatGPT to help plan, implement, document, and test the capstone, and to generate the recorded manual filing review. For this project, I used the documented manual response. I reviewed the evidence and own the analysis and decision. This project is for education and does not provide investment advice.
 
 “The decision is whether to admit NVIDIA to a paper portfolio and at what weight. I began with my earlier valuation and portfolio work. The valuation supplied a range of per-share values. The portfolio work supplied a method for comparing risk across weights. The important change was to connect them. The bear valuation now gives the portfolio a price shock and a starting point for an explicit position limit.”
 

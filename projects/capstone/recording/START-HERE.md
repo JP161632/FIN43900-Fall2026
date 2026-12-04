@@ -1,45 +1,39 @@
-# Start here for capstone recording
+﻿# Start here for capstone recording
 
-The three read-aloud scripts are ready for rehearsal and recording. Read the quoted passages aloud. Bracketed lines are screen cues.
+Read the quoted passages in each script aloud. Bracketed lines tell you what to show.
 
-## Before the final take
+## 1. Open the updated app
 
-The locked prediction and paired result are complete. The weight ceiling rose from 6.72% to 13.44%, and final admissible weight stayed at 0%. Your filing-evidence disposition is recorded and in the Video 1 script.
+If the app is open, press **Ctrl+R** in the browser. Click **Rerun** if Streamlit offers it. You have the current app if the sidebar shows **Manual response**, **Load recorded manual review**, and **5% / 10%**.
 
-GitHub login and admin access to the course submission fork were verified. The fork is public. Keep personal details and private Edition A notes outside the repository.
-
-The assignment names Purdue GenAI Studio as the primary route and explicitly allows a documented manual protocol if the API fails. The live route was unavailable in this session because it had no Purdue API configuration. The manual run already has the exact prompt and verbatim output and passed the app's quote check. Your review accepts the mechanism for paper review and retains the modeled margins.
-
-## Rehearse
-
-1. Open the capstone folder in VS Code. Open the following files with Ctrl+P in this order. Use the indicated script when recording.
-
-   | Video | Script | Evidence to open |
-   | --- | --- | --- |
-   | 1 · Build with AI | [Read aloud](video-1-read-aloud.md) | `outputs/manual-ai-record.json`, `evidence_review.py`, final locked record |
-   | 2 · Technical | [Read aloud](video-2-read-aloud.md) | `README.md`, `analysis.py`, `evidence_review.py`, `test_capstone.py`, terminal, app |
-   | 3 · Committee | [Read aloud](video-3-read-aloud.md) | Live browser app, followed by memo if useful |
-
-2. Start the app from Windows PowerShell and keep that terminal open. Open the local URL shown in the terminal. Leave the app at its baseline with the decision and four metric cards visible.
+If the page is closed or still shows the old screen, use the PowerShell window that started Streamlit. Press **Ctrl+C** there if an old server is running, then paste these lines. Keep that terminal open and use the Local URL it prints.
 
 ~~~powershell
 Set-Location 'C:\Users\13177\FIN43900-Fall2026\projects\capstone'
 & .\.venv\Scripts\python.exe -m streamlit run app.py
 ~~~
 
-3. Open a second PowerShell terminal in the same directory. Run the test command once to rehearse. Running these baseline tests is separate from the locked exercise.
+## 2. Set up Kaltura Capture
+
+Turn on **screen, camera, and microphone**. Make a 15-second test and check that the version you can upload to YouTube shows the app, your face, and clear audio together. Keep the script off the captured screen. [Kaltura capture and export](https://knowledge.kaltura.com/help/troubleshooting-capture)
+
+## 3. Record in this order
+
+| Video | Start here | During the recording |
+| --- | --- | --- |
+| **3 · Committee · 8 min max** | Start with the live app open and the sidebar budget at **5%**. | Read the two opening statements, give both votes, then scroll to **Illustrative joint stress**. [Read-aloud script](video-3-read-aloud.md) |
+| **1 · Build with AI · 6 min max** | Start on the app or README. | In the app, select **Manual response** and click **Load recorded manual review**. Explain your gross-margin check and show the locked prediction. [Read-aloud script](video-1-read-aloud.md) |
+| **2 · Technical · 10 min max** | Start in VS Code on the README. Open the second PowerShell terminal before recording. | Show the code, run the tests below, then switch to the app and show the manual route. [Read-aloud script](video-2-read-aloud.md) |
+
+For Video 2, use a second PowerShell window so Streamlit keeps running.
 
 ~~~powershell
+Set-Location 'C:\Users\13177\FIN43900-Fall2026\projects\capstone'
 & .\.venv\Scripts\python.exe .\test_capstone.py
 ~~~
 
-4. Set your recorder to capture the display plus microphone and webcam. Position your face inset away from the price and decision cards. Hide notifications and close credential screens. Keep the script on a second screen, phone, or printed page. Record and replay 15 seconds before a full take.
-5. For Video 3, start recording with the live app already in view. For Video 2, start on the README in VS Code and capture the entire display for the terminal-to-browser switch. For Video 1, show the AI evidence record and the original prediction permalink when the script calls for them.
-6. Aim for 4–5 minutes for Video 1, 6–8 minutes for Video 2, and 5–6 minutes for Video 3. The capstone caps are 6, 10, and 8 minutes respectively. Use the time for pointing at evidence and navigating. Replay each take and check that your face, disclosures, and evidence are audible and visible.
+**Manual review on camera.** Click **Load recorded manual review** to show the existing reply. To show the exact prompt, expand **Paste a new response**. The recording uses the saved response and your recorded review. Purdue login and a fresh model call are unnecessary.
 
-## After recording
+## 4. Upload and send the links
 
-1. Upload the three videos to YouTube Studio as **Unlisted**, or **Public** if you choose. [YouTube visibility settings](https://support.google.com/youtube/answer/157177)
-2. In YouTube Studio, open **Subtitles**, select the video, and add or edit the English captions. Review exact words against the recording. Check NVIDIA/NVDA, WACC, DCF, SEC, names, dates, percentages, and dollars. Turn on captions in playback to confirm. [YouTube captions](https://support.google.com/youtube/answer/2734796)
-3. Open each URL in an InPrivate/incognito window and play part of each video. Confirm audio, captions, and accessibility. Send the three URLs, their actual durations, and transcript text or caption files. Send any timestamps you noted. We can extract the index from the transcripts if timestamps are included.
-4. Verify grader access to the GitHub repository using the assignment's stated method. With the finalized manifest and Markdown attachments, submit in Brightspace and open the receipt. Keep the receipt privately.
+Upload each video to YouTube as **Unlisted**. Review captions for tickers and numbers, then open each link in a private browser window. Send the three links, actual durations, and transcript text or caption files for the final manifest. [YouTube visibility](https://support.google.com/youtube/answer/157177) · [YouTube captions](https://support.google.com/youtube/answer/2734796)
