@@ -1,0 +1,105 @@
+{
+  "prediction_commit": "22bee2900531c1d0384e208f155d73e4bf176646",
+  "changed_input": "NVDA-only stress loss limit as fraction of portfolio value",
+  "source_sha256": {
+    "analysis.py": "cab771ef6eb089f97fcaa9c841a7d2937b64b538c944c1acbf9b30d4a64528b3",
+    "vendor/valuation.py": "dff8a3b64f3a95d7f0fa640200a9e9e0b625513ffc9e5f4277cfd7295567bcc3",
+    "vendor/portfolio.py": "26ddfbcd9b5da5a344ff8c492eb9eff9effe640a69d7d756fd93bc973d88531a",
+    "data/valuation-inputs.json": "89acf56b128bc556277cefc7f37b297939924f7346231ce41eb4c194c9976d43",
+    "data/portfolio-estimates.json": "710760f3a013bc6b36ada7be8984db4275534f81aa903e9d8807c105eda2bab0",
+    "docs/locked-prediction.md": "125c95b60806e6f89f7509fbba9cadeaf802f13bc88ced14672b223495b6b5ee"
+  },
+  "baseline": {
+    "as_of": "2026-09-10",
+    "portfolio_observations": [
+      "2023-08-31",
+      "2026-08-31"
+    ],
+    "portfolio_monthly_returns": 36,
+    "price_usd_per_share": 218.36,
+    "valuation_usd_per_share": {
+      "low": 55.93032637917989,
+      "base": 118.58486735166377,
+      "high": 212.07788188517438
+    },
+    "entry_ceiling_usd_per_share": 94.86789388133103,
+    "bear_downside": 0.7438618502510539,
+    "nvda_loss_budget": 0.05,
+    "nvda_concentration_cap": 0.25,
+    "nvda_stress_weight_ceiling": 0.06721678223332056,
+    "nvda_admissible_ceiling": 0.0,
+    "valuation_gate_pass": false,
+    "evidence_accepted": false,
+    "candidate": {
+      "weights": {
+        "NVDA": 0.0,
+        "MSFT": 0.55,
+        "TSM": 0.45,
+        "QCOM": 0.0
+      },
+      "annualized_sample_return": 0.3622820075137461,
+      "annualized_volatility": 0.2218294906371493,
+      "nvda_stress_loss": 0.0
+    },
+    "equal_weight_reference": {
+      "weights": {
+        "NVDA": 0.25,
+        "MSFT": 0.25,
+        "TSM": 0.25,
+        "QCOM": 0.25
+      },
+      "annualized_sample_return": 0.39863846625117,
+      "annualized_volatility": 0.2718959558546122,
+      "nvda_stress_loss": 0.18596546256276347
+    },
+    "paper_action": "Defer NVDA paper admission",
+    "system_ask": "Revise before approval for committee decision use"
+  },
+  "changed": {
+    "as_of": "2026-09-10",
+    "portfolio_observations": [
+      "2023-08-31",
+      "2026-08-31"
+    ],
+    "portfolio_monthly_returns": 36,
+    "price_usd_per_share": 218.36,
+    "valuation_usd_per_share": {
+      "low": 55.93032637917989,
+      "base": 118.58486735166377,
+      "high": 212.07788188517438
+    },
+    "entry_ceiling_usd_per_share": 94.86789388133103,
+    "bear_downside": 0.7438618502510539,
+    "nvda_loss_budget": 0.1,
+    "nvda_concentration_cap": 0.25,
+    "nvda_stress_weight_ceiling": 0.13443356446664112,
+    "nvda_admissible_ceiling": 0.0,
+    "valuation_gate_pass": false,
+    "evidence_accepted": false,
+    "candidate": {
+      "weights": {
+        "NVDA": 0.0,
+        "MSFT": 0.55,
+        "TSM": 0.45,
+        "QCOM": 0.0
+      },
+      "annualized_sample_return": 0.3622820075137461,
+      "annualized_volatility": 0.2218294906371493,
+      "nvda_stress_loss": 0.0
+    },
+    "equal_weight_reference": {
+      "weights": {
+        "NVDA": 0.25,
+        "MSFT": 0.25,
+        "TSM": 0.25,
+        "QCOM": 0.25
+      },
+      "annualized_sample_return": 0.39863846625117,
+      "annualized_volatility": 0.2718959558546122,
+      "nvda_stress_loss": 0.18596546256276347
+    },
+    "paper_action": "Defer NVDA paper admission",
+    "system_ask": "Revise before approval for committee decision use"
+  },
+  "executed_at_utc": "2026-12-04T16:30:06.919924+00:00"
+}

@@ -1,4 +1,4 @@
-﻿# Video 3 · Committee presentation
+# Video 3 · Committee presentation
 
 **Target** 5–6 minutes. **Maximum** 8 minutes. Start with the live app already running and your face visible.
 
@@ -20,6 +20,8 @@
 
 “I would reopen paper admission if a refreshed price clears a recalculated entry ceiling, I can defend the filing inference, and a positive weight fits the approved limits. I would revise the system before approving it for committee use because the single-name stress holds other prices flat, and the estimates come from a small familiar historical sample. I would require a joint portfolio shock, broader concentration limits, and genuinely prospective evidence before a capital decision.”
 
-[Insert your final committee judgment and your own reason for the risk limits, with the verified locked result if it changes the story.]
+?I also tested a ten percent loss budget. The stress-only weight ceiling approximately doubled, while the entry test continued to require a zero admissible weight. Relaxing the risk limit alone would not reverse the vote at this price.?
+
+[Before the final take, add your own reason for the risk limits and confirm the committee votes.]
 
 “My requested votes are to defer the NVIDIA paper allocation at this snapshot and return the system for revision before approval.”

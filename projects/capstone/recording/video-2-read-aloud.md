@@ -1,4 +1,4 @@
-﻿# Video 2 · Technical walkthrough
+# Video 2 · Technical walkthrough
 
 **Target** 6–8 minutes. **Maximum** 10 minutes. Record the desktop and webcam. Open a separate terminal for the live baseline tests.
 
@@ -28,7 +28,9 @@
 
 “These tests check the hand-calculated discounted cash flow and loss cap. They catch an invalid shared reference price and a portfolio snapshot containing observations beyond the valuation date. They also verify the quote guard and the baseline screen in Streamlit. The clean-environment run reproduced the visible output.”
 
-[Show the forecast-to-portfolio result from the locked change and the validation record. Explain what was held fixed, whether the measured effect agreed with the prediction, and which result is sensitive. Show the saved result instead of running another variant on camera.]
+[Open the saved locked result.]
+
+?The prediction was on GitHub before execution. We changed only the NVDA loss budget, from five to ten percent of the portfolio. The stress-only ceiling doubled from six point seven two to thirteen point four four percent. The bear downside, price, and filing status stayed fixed. The admissible weight remained zero, which is what I predicted.?
 
 ### 5:20 · Switch to the running app
 

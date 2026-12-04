@@ -1,10 +1,10 @@
 # Start here for capstone recording
 
-The three read-aloud scripts are rehearsal drafts. Bracketed cues identify the lines that depend on your own answers, the GitHub prediction commit, or the final test. Wait to record final takes until those lines have been filled and the numbers have been verified.
+The three read-aloud scripts are rehearsal drafts. Bracketed cues identify the lines that depend on your own answers, your evidence judgment or decision review. Wait to record final takes until those lines have been filled and the numbers have been verified.
 
-## Do this first
+## Before the final take
 
-Write one short prediction independently, with AI off. Use the proposed maximum loss from an NVDA-only shock as your one changed input. The starting limit is 5% of the whole portfolio's value. Pick a different percentage yourself. Two questions matter: how much NVDA do you think the loss limit alone will allow, and will the app still say to defer NVDA or permit paper admission? A direction is enough for the weight. Save your original wording and paste it in chat. Keep the scenario unrun until the prediction is committed to GitHub.
+The locked prediction and paired result are complete. The weight ceiling rose from 6.72% to 13.44%, and final admissible weight stayed at 0%. Review the manual filing inference and give your own disposition before recording.
 
 GitHub login and admin access to the course submission fork were verified. The fork is public. Keep personal details and private Edition A notes outside the repository.
 

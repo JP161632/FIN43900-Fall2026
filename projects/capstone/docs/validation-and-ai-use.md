@@ -24,7 +24,18 @@ A fresh CPython 3.13 Windows virtual environment was provisioned on December 4, 
 
 ## Locked Changed-Input Record
 
-**Pending the student-authored, AI-off prediction and a GitHub commit containing it.** Keep the original prediction verbatim and record the commit permalink. Record the exact old/new values and units, predicted metric direction and decision, executed values and direction, actual decision effect, and an explanation of any difference. The locked scenario has yet to run.
+The student's original prediction was preserved verbatim in a [GitHub commit](https://github.com/JP161632/FIN43900-Fall2026/blob/22bee2900531c1d0384e208f155d73e4bf176646/projects/capstone/docs/locked-prediction.md) and verified on GitHub before execution. GitHub reports the commit at 16:29:40 UTC on December 4, 2026. The [paired result](../outputs/locked-scenario.json) was recorded at 16:30:06 UTC.
+
+| Item | Baseline | Locked change |
+| --- | ---: | ---: |
+| NVDA-only stress loss limit (% of whole portfolio value) | 5.00% | 10.00% |
+| NVDA bear downside (% of share price) | 74.39% | 74.39% |
+| NVDA stress-only weight ceiling (% of portfolio value) | 6.72% | 13.44% |
+| NVDA admissible weight after all gates (% of portfolio value) | 0.00% | 0.00% |
+| Paper admission decision | Defer | Defer |
+| System decision | Revise before approval | Revise before approval |
+
+The student predicted the stress-only ceiling would rise and that paper admission would remain deferred. Both matched the result. The 25% NVDA concentration cap did not bind. The price remained above the entry ceiling at $218.36 versus $94.87, and the filing review remained unaccepted in both runs. The price gate alone sufficed to block admission. The equal-weight benchmark still exceeded the doubled loss budget at an 18.60% shock loss. Reproduce with `python run_locked_scenario.py` from the capstone directory.
 
 ## AI review
 
