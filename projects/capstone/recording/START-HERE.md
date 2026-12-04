@@ -1,6 +1,6 @@
 # Start here for capstone recording
 
-The three read-aloud scripts are rehearsal drafts. Bracketed cues identify the lines that depend on your own answers, your evidence judgment or decision review. Wait to record final takes until those lines have been filled and the numbers have been verified.
+The three read-aloud scripts are ready for rehearsal and recording. Read the quoted passages aloud. Bracketed lines are screen cues.
 
 ## Before the final take
 

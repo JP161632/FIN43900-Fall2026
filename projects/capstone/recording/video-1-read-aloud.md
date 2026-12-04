@@ -20,7 +20,7 @@
 
 [Open the [prediction commit](https://github.com/JP161632/FIN43900-Fall2026/blob/22bee2900531c1d0384e208f155d73e4bf176646/projects/capstone/docs/locked-prediction.md), then the paired results.]
 
-?I predicted that raising the NVDA-only portfolio loss budget from five to ten percent would increase the risk-only weight ceiling and leave the paper decision at defer. The ceiling rose from six point seven two to thirteen point four four percent. The final admissible weight stayed at zero because the price still failed the entry test. Filing evidence was still pending in both runs.?
+“I predicted that raising the NVDA-only portfolio loss budget from five to ten percent would increase the risk-only weight ceiling and leave the paper decision at defer. The ceiling rose from six point seven two to thirteen point four four percent. The final admissible weight stayed at zero because the price still failed the entry test. Filing evidence was still pending in both runs.”
 
 “I didn’t write down a starting capstone decision before building. The first recorded framing came from our AI-assisted planning on December fourth. It asked whether the committee should admit NVIDIA to the paper portfolio and at what weight. After connecting the valuation to the stress test, I could explain separately why the price ruled out admission and how much weight the stress limit alone would allow.”
 

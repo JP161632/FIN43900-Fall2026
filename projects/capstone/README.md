@@ -2,7 +2,7 @@
 
 **AI use.** ChatGPT assisted with planning, code, documentation, and the manual filing-evidence run. The application also supports Purdue GenAI Studio for filing review.
 
-**Ownership.** The analysis and decision are mine upon my review and approval. Education only. This project does not provide investment advice.
+**Ownership.** I reviewed the evidence and own the analysis and decision. Education only. This project does not provide investment advice.
 
 ## Run from a fresh checkout
 

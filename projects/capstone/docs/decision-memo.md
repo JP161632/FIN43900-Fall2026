@@ -2,7 +2,7 @@
 
 **AI use.** ChatGPT assisted with code, drafting, and filing-evidence review. The application supports Purdue GenAI Studio with a documented manual route.
 
-**Ownership.** The analysis and decision are mine upon my review and approval. Education only. This project does not provide investment advice.
+**Ownership.** I reviewed the evidence and own the analysis and decision. Education only. This project does not provide investment advice.
 
 **To the investment committee**
 
@@ -10,10 +10,10 @@
 
 **Horizon** 12–24 months, paper portfolio, zero opening NVDA weight
 
-## Proposed committee votes
+## Committee votes
 
-- **Defer NVDA paper admission and set admissible weight at 0%.** At $218.36 per share, NVDA exceeds the $94.87 entry ceiling derived from a 20% discount to the base DCF. The low/base/high values are $55.93/$118.58/$212.08 per share.
-- **Revise before approving the system for committee decision use.** Use this snapshot for historical review. Require an approved loss budget, verified filing inference, and a prospective evaluation with executable prices before relying on the system for new decisions. No capital deployment is requested.
+- **Defer NVDA paper admission and set admissible weight at 0%.** At $218.36 per share, NVDA exceeds the $94.87 entry ceiling derived from a 20% discount to the base DCF. The low/base/high values are $55.93/$118.58/$212.08 per share. The close even exceeds the high case, leaving no modeled margin of safety.
+- **Revise before approving the system for committee decision use.** Use this snapshot for historical paper review. The 36-month backward-looking sample produces a 55% MSFT and 45% TSM candidate, and the NVDA-only stress holds every other stock flat. Require a joint multi-name stress, tighter portfolio-wide concentration limits, an approved risk budget, and prospective evaluation with executable prices before relying on the system for new decisions. No capital deployment is requested.
 
 ## Portfolio implication
 

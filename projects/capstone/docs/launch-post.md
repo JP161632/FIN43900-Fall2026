@@ -2,7 +2,7 @@
 
 **AI use.** I used ChatGPT to help plan, implement, document, and test the project, including a manual filing-evidence review. The app also supports Purdue GenAI Studio.
 
-**Ownership.** The analysis and decision are mine upon my review and approval. This project is for education and does not provide investment advice.
+**Ownership.** I reviewed the evidence and own the analysis and decision. This project is for education and does not provide investment advice.
 
 A valuation range becomes more useful when it changes what a portfolio committee can do. I built NVDA Committee Review to make that connection visible. It takes a historical NVIDIA cash-flow valuation and a previously built portfolio risk model, then asks whether a committee with zero NVIDIA exposure should admit it to a paper portfolio. The reviewer can see the valuation range, the loss contribution at a given weight, the conditions for admission, and the status of the filing evidence on one screen.
 
