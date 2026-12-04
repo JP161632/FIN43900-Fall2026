@@ -79,6 +79,27 @@ class CapstoneChecks(unittest.TestCase):
         self.assertEqual(app.metric[0].value, "$218.36")
         self.assertEqual(app.metric[3].value, "0.0%")
 
+    def test_recorded_manual_review_through_app(self):
+        record_path = ROOT / "outputs" / "manual-ai-record.json"
+        record = json.loads(record_path.read_text(encoding="utf-8"))
+        app = AppTest.from_file(str(ROOT / "app.py")).run(timeout=20)
+        app.radio[0].set_value("Manual response").run()
+        app.text_area[0].set_value(record["raw"])
+        app.button[0].click().run()
+        self.assertEqual(len(app.error), 0)
+        app.checkbox[0].check().run()
+        self.assertEqual(len(app.exception), 0)
+        self.assertEqual(app.subheader[0].value, "Defer NVDA paper admission")
+
+        quote = validate_review(record["raw"])["quote"]
+        tampered = json.loads(record["raw"])
+        tampered["quote"] = quote + " This unsupported sentence was added."
+        app.text_area[0].set_value(json.dumps(tampered))
+        app.button[0].click().run()
+        self.assertEqual(len(app.exception), 0)
+        self.assertIn("Evidence rejected", app.error[0].value)
+        self.assertEqual(len(app.checkbox), 0)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

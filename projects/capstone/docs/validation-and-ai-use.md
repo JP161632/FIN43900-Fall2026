@@ -8,6 +8,8 @@ The [portfolio snapshot](../data/portfolio-estimates.json) uses 36 monthly adjus
 
 ## Independent tests and decision consequences
 
+The December 4 pre-recording audit rechecked all four source archives against their hashes and reconstructed 61 monthly prices per ticker in the original Project 2 snapshot. The capstone takes 37 monthly prices through August 2026 and computes 36 returns. All published return, volatility and correlation entries matched the independently rebuilt snapshot exactly. Reproducing this source-level check requires the original Project 2 files.
+
 | Check | Expected | Baseline result |
 | --- | --- | --- |
 | Hand DCF | $100 year-one FCFF and $10 terminal cash flow at 10% WACC, zero growth produce $181.8182 PV | Pass |
@@ -18,6 +20,7 @@ The [portfolio snapshot](../data/portfolio-estimates.json) uses 36 monthly adjus
 | Benchmark | 25% times 74.39% equals 18.60% NVDA-only portfolio loss, exceeding 5% | Pass |
 | Synthetic cross-component disagreement | A price below the entry ceiling still admits 0% with evidence pending; after acceptance, the synthetic risk budget limits NVDA to 10%, while equal weight breaches the budget | Pass |
 | AI guard failure | A valid filing ID paired with a manipulated quote is rejected | Pass |
+| Manual AI workflow | Recorded response loads and can be accepted in the app. A modified quote is rejected with no approval control. | Pass |
 | Streamlit entry point | Baseline app renders $218.36 and 0.0% admissible NVDA weight | Pass |
 
 A fresh CPython 3.13 Windows virtual environment was provisioned on December 4, 2026. The first sandboxed package install could not reach the package index. With approved network access, the install succeeded and `pip check` reported no broken requirements. Streamlit started over loopback and both its health endpoint and root returned HTTP 200. The app tests passed and fresh analysis JSON matched the frozen output exactly. Reproduce the automated checks with `python test_capstone.py`. The recorded test fixture for the bad quote is synthetic. The arithmetic stress is conditional and excludes other asset moves, liquidity and execution costs. The training sample is familiar and narrow. A prospective period and a multi-name stress are needed before using the app for actual allocation. No untouched holdout is claimed.
