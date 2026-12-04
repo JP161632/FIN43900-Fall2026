@@ -17,6 +17,8 @@
 
 ## Portfolio implication
 
+The student did not write down an initial capstone decision before building. The earliest recorded framing was the December 4 AI-assisted planning discussion about admitting NVDA to the paper portfolio. It establishes the origin of the decision question.
+
 The low case implies a 74.39% NVDA-only price shock. A proposed 5% maximum portfolio-value loss from that shock permits a 6.72% NVDA weight before other gates and grid rounding. The 25% equal-weight reference would lose 18.60% of portfolio value from NVDA alone. The valuation gate cuts the admissible weight to zero. The unconstrained remaining names yield a historical grid candidate of 55% MSFT and 45% TSM with 22.18% estimated annualized volatility, versus 27.19% for equal weight. Those concentrated weights are a research illustration and require a broader mandate review.
 
 ## Conditions for reconsideration
