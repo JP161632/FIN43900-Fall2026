@@ -1,0 +1,23 @@
+Capstone Video 3 - Committee presentation
+
+Edited captions. Finance terms, numbers, and punctuation corrected. Spoken name omitted.
+
+[0:01] Live app and disclosures
+
+Hi everyone, [name omitted] back here with video number three where we're going to start talking about my NVIDIA committee review that I created in my live app. So I used ChatGPT to help build and test the analysis and review filing evidence for this project. I used a documented manual response just because I was having some a little bit of trouble with Purdue GenAI Studio, even though I left it as an option in case eventually I end up setting that up. I reviewed the evidence and own the analysis and decision. This project is for education and does not provide investment advice.
+
+[0:38] Committee votes
+
+I'm asking for two votes. First, defer NVIDIA paper admission at the September 10th reference price and keep the admissible weight at zero. Second, revise the system before approving it for committee decision use. The proposed scope is a historical paper portfolio with a 12- to 24-month review horizon. And as we move through this,
+
+[1:00] Valuation and single-name stress
+
+the NVIDIA close was $218.36. The low, base, and high cash-flow cases are approximately $56, $119, and $212 per share. The base case with a 20% discount gives an entry ceiling of about $95. The historical close is also above the high case of $212.08. So this price leaves no margin of safety in the modeled range. The bear case gives an NVIDIA shock of about 74%. The proposed budget allows 5% of portfolio value to be lost in this single-name shock. That gives a mathematical mathematical weight ceiling of about 6.7% before the entry and evidence gates. By comparison, an equal-weight portfolio begins with 25% NVIDIA, which translates into an 18.6% loss in this stress. The historical candidate puts 55% in Microsoft and 45% in TSMC. Those weights are a useful warning about concentration in a small sample. The 5% loss budget and 25% NVIDIA cap are
+
+[2:13] Joint stress and concentration
+
+assumptions for this exercise. And as we scroll down here to the illustrative joint stress that I did, when I shock all four names together, the paper candidate loses 24.5% and equal weight loses 37.35%. The fixed illustration with the 40% cap lowers the largest holding from 55% to 40%. With a 25% loss in the scenario, that is a trade-off I want this committee to see. Only the NVIDIA shock comes from the DCF. The other three are scenario assumptions. And as we go back up here to the top, also keep in mind that we're assuming a 5% stress budget, and you can change that right here in this app. I
+
+[2:56] Reversal triggers and final votes
+
+would reopen paper admission if a refreshed price clears a recalculated entry ceiling. I can defend the filing inference and a positive weight fits the approved limits. The joint stress is one illustration and the portfolio estimates come from a small historical sample. Before asking the committee to rely on the system, I would test a wider range of joint shocks, tighten portfolio-wide concentration limits, and test the approach prospectively. I also tested a 10% loss budget and the stress the stress-only weight ceiling approximately doubled while the entry test continued to require zero admissible weight. Relaxing the risk limit alone would not reverse the vote at this price. My requested votes are to defer the NVIDIA paper allocation at this snapshot and return the system for a revision before approval. Thank you.

@@ -1,0 +1,27 @@
+Capstone Video 2 - Technical walkthrough
+
+Edited captions. Finance terms, numbers, and punctuation corrected. Spoken name omitted.
+
+[0:01] Opening and README
+
+Hi everyone, [name omitted] back here with video number two where we're going to get into a little bit more technicals. look at my app, kind of look at the terminal and the different type of things behind it in VS Code. so to start off, I used ChatGPT to help write and test this app and to review filing evidence through a documented manual response. I reviewed and own the analysis and decision. This is for education and not investment advice. Got to keep saying that. So this README is where a reviewer starts. It gives a command to run the app and links to the saved result. The app combines my NVIDIA valuation from Project 1 with the portfolio risk method from Project 2. So yeah, as you can see, this is just a README right here, NVDA Committee review. yeah, basically just gets into a little bit of everything. And now
+
+[0:48] Valuation-to-risk code
+
+we're going to switch it up and go to our analysis code, and we are going to search for downside_cap, which is right here. So this function takes the bear-case value and the reference share price and turns them into a downside percentage. The portfolio uses that downside to limit how much NVIDIA it could hold in the portfolio. At a 5% loss budget, the stress rule by itself allows about 6.72%. Other checks can lower the final allowed weight. All right. Now, as we got that
+
+[1:30] Live validation tests
+
+figured out, we are going to open up my PowerShell and we are going to copy this command in here. And as that runs, these checks cover the valuation, the portfolio calculations and what happens when a shared input is invalid. They also check that the app accepts the stored model reply and rejects an altered filing quote. And as you can see here, the app passed the tests. And that's shown right here where it says it ran nine tests, and they're OK. All right. Now,
+
+[2:03] Live replay of the locked change
+
+we are going to switch back into my app. I have a ton of tabs open, so excuse that. and the left sidebar, we are going to get out of this. Just kidding. We're going to click. for the NVIDIA stress budget, we're going to change it from 5% to 10%. and this is a replay of my locked test. I committed my prediction before the original run. Raising the loss budget from 5% to 10% raises the stress-only ceiling from 6.72% to 13.44%. This final allowed weight is still zero because the share price is above the entry ceiling. And as you can see here, I already did some of this, but
+
+[2:43] Restore baseline and show manual review
+
+we're going to switch back to 5%. I already did this because I was checking it out, but usually it would have nothing here and you would hit load recorded manual review. and you would drop down here. and this Oh, before I actually get into this, we're also going to go down into our Illustrative joint stress here, so kind of can look at these both here side by side. this loads the saved AI response. The app checks the filing ID and the exact quote. I reviewed whether the explanation applied to our
+
+[3:14] Joint stress and closing
+
+valuation assumptions and this table shows a separate stress where all four stocks fall together. The paper candidate loses 24.5% in the scenario and equal weight loses 37.35%. It shows why a portfolio with zero NVIDIA can still have substantial downside. That is why the memo asks for more testing before the committee relies on the system. All right, everyone, that's all I have for Video 2. I appreciate it and I will be having Video 3 up here shortly after. So, thank you.

@@ -1,0 +1,27 @@
+Capstone Video 1 - Build with AI
+
+Edited captions. Finance terms, numbers, and punctuation corrected. Spoken name omitted.
+
+[0:02] Opening and decision
+
+Hi everyone, [name omitted] here with video number one for my capstone project. excited to get into this and yeah, let's just get started. so for this I use ChatGPT to help plan, implement, document and test the capstone and to generate the recorded manual filing review. for this project I used a documented manual response. I reviewed the evidence and own the analysis and decision. this project is for education and does not provide investment advice. The decision is whether to admit NVIDIA to a paper portfolio and at what weight. I began with my earlier valuation and portfolio work. The valuation supplied a range of per-share values. The portfolio work supplied a method for comparing risk across weights. The important change was to connect them. The bear valuation now gives the portfolio a price shock and a starting point for an explicit position limit. So, as we look on the left here,
+
+[0:56] Manual filing review
+
+we see the manual review and source. So, I have my stress budget at 5%. And then I have my manual response loaded. So, now we're going to hit load recorded manual review. As you can see, you have access to the NVIDIA Form 10-K, and also the gross margin driver right here. So I loaded that saved AI response and it points to NVIDIA's annual filing and identifies gross margin as the driver to check. The app verifies the filing ID and quote, I still have to decide whether the conclusion follows from the evidence. The validation record preserves the exact prompt and reply. And now as I drag over my full written review, it's right here. and let me kind of get set up right here for you.
+
+[1:50] Student review and gross margins
+
+Yeah. So I checked the quarterly filing and accepted the explanation as a paper-review risk. The filing confirms that a past H20 charge affected gross margin. I kept our forecast margins as modeled because one historical charge does not show it will recur. The bear case already lowers the gross margins and includes a separate one-time $10 billion operating charge below gross profit. Applying another haircut for the same modeled charge would count it twice. And now as I drag over my
+
+[2:20] Locked prediction and paired results
+
+my prediction commit you can see I predicted that raising the NVIDIA-only portfolio loss budget from 5% to 10% would increase the stress-only weight ceiling and leave the paper decision at defer. The ceiling rose from 6.72% to 13.44%. The final admissible weight stayed at zero because the price still failed the entry test. Filing evidence was still pending in both. And as I switch over to my paired results table, apologize. Here it is right here. I scroll down to the Locked Changed-Input
+
+[2:59] Initial capstone framing
+
+record. and I didn't write down a starting capstone decision before building. The first recorded framing came from our AI-assisted planning, and it asked whether the committee should admit NVIDIA to the paper portfolio and at what weight. after connecting the valuation to the stress test, I could explain separately why the price ruled out admission and how much weight the stress limit alone would
+
+[3:20] Return to the app and review conditions
+
+allow. So now as we go back to our app, looking at these four right here, the app puts the price gate, stress limit, and filing evidence next to each other. At the historical close, the price fails the valuation test even if I accept the filing inference. That is an example of why I made the model's evidence a separate condition. For the next review, I would recheck the valuation inputs and look for evidence that the shock and risk budget are appropriate before relying on the sizing decision. And that's all for video one. Thank you. I appreciate it.

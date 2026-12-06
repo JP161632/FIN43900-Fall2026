@@ -1,0 +1,359 @@
+1
+00:00:01,839 --> 00:00:04,240
+Hi everyone, [name omitted] back here with
+
+2
+00:00:04,240 --> 00:00:06,080
+video number three where we're going to
+
+3
+00:00:06,080 --> 00:00:07,839
+start talking about my NVIDIA committee
+
+4
+00:00:07,839 --> 00:00:10,880
+review that I created in my live app.
+
+5
+00:00:10,880 --> 00:00:13,599
+So I used ChatGPT to help build and
+
+6
+00:00:13,599 --> 00:00:15,440
+test the analysis and review filing
+
+7
+00:00:15,440 --> 00:00:17,600
+evidence for this project. I used a
+
+8
+00:00:17,600 --> 00:00:19,680
+documented manual response just because
+
+9
+00:00:19,680 --> 00:00:21,520
+I was having some a little bit of
+
+10
+00:00:21,520 --> 00:00:23,439
+trouble with Purdue GenAI
+
+11
+00:00:23,439 --> 00:00:25,039
+Studio, even though I left it as an
+
+12
+00:00:25,039 --> 00:00:28,480
+option in case eventually I end up
+
+13
+00:00:28,480 --> 00:00:30,720
+setting that up. I reviewed the
+
+14
+00:00:30,720 --> 00:00:33,520
+evidence and own the analysis and
+
+15
+00:00:33,520 --> 00:00:35,360
+decision. This project is for education
+
+16
+00:00:35,360 --> 00:00:38,000
+and does not provide investment advice.
+
+17
+00:00:38,000 --> 00:00:40,399
+I'm asking for two votes. First, defer
+
+18
+00:00:40,399 --> 00:00:42,480
+NVIDIA paper admission at the September
+
+19
+00:00:42,480 --> 00:00:44,559
+10th reference price and keep the
+
+20
+00:00:44,559 --> 00:00:46,719
+admissible weight at zero. Second,
+
+21
+00:00:46,719 --> 00:00:48,480
+revise the system before approving it
+
+22
+00:00:48,480 --> 00:00:50,480
+for committee decision use. The
+
+23
+00:00:50,480 --> 00:00:52,399
+proposed scope is a historical paper
+
+24
+00:00:52,399 --> 00:00:55,840
+portfolio with a 12- to 24-month review
+
+25
+00:00:55,840 --> 00:01:00,239
+horizon. And as we move through this,
+
+26
+00:01:00,239 --> 00:01:04,799
+the NVIDIA close was $218.36.
+
+27
+00:01:04,799 --> 00:01:07,280
+The low, base, and high cash-flow cases
+
+28
+00:01:07,280 --> 00:01:11,680
+are approximately $56, $119,
+
+29
+00:01:11,680 --> 00:01:15,119
+and $212 per share. The base
+
+30
+00:01:15,119 --> 00:01:18,320
+case with a 20% discount gives an
+
+31
+00:01:18,320 --> 00:01:21,200
+entry ceiling of about $95. The
+
+32
+00:01:21,200 --> 00:01:23,360
+historical close is also above the high
+
+33
+00:01:23,360 --> 00:01:25,920
+case of $212.08.
+
+34
+00:01:25,920 --> 00:01:27,840
+So this price leaves no margin of safety
+
+35
+00:01:27,840 --> 00:01:30,880
+in the modeled range. The bear case gives
+
+36
+00:01:30,880 --> 00:01:34,640
+an NVIDIA
+
+37
+00:01:34,640 --> 00:01:37,759
+shock of about 74%. The proposed budget
+
+38
+00:01:37,759 --> 00:01:40,400
+allows 5% of portfolio value to be lost
+
+39
+00:01:40,400 --> 00:01:42,720
+in this single-name shock. That gives a
+
+40
+00:01:42,720 --> 00:01:45,119
+mathematical
+
+41
+00:01:45,119 --> 00:01:46,799
+mathematical weight ceiling of about
+
+42
+00:01:46,799 --> 00:01:50,479
+6.7% before the entry and evidence gates.
+
+43
+00:01:50,479 --> 00:01:52,560
+By comparison, an equal-weight portfolio
+
+44
+00:01:52,560 --> 00:01:55,680
+begins with 25% NVIDIA, which translates
+
+45
+00:01:55,680 --> 00:01:59,520
+into an 18.6% loss in this stress. The
+
+46
+00:01:59,520 --> 00:02:01,840
+historical candidate puts 55% in
+
+47
+00:02:01,840 --> 00:02:05,920
+Microsoft and 45% in TSMC. Those
+
+48
+00:02:05,920 --> 00:02:07,840
+weights are a useful warning about
+
+49
+00:02:07,840 --> 00:02:10,560
+concentration in a small sample. The 5%
+
+50
+00:02:10,560 --> 00:02:13,280
+loss budget and 25% NVIDIA cap are
+
+51
+00:02:13,280 --> 00:02:15,680
+assumptions for this exercise. And as we
+
+52
+00:02:15,680 --> 00:02:17,120
+scroll down here to the illustrative
+
+53
+00:02:17,120 --> 00:02:19,840
+joint stress that I did, when
+
+54
+00:02:19,840 --> 00:02:21,680
+I shock all four names together, the
+
+55
+00:02:21,680 --> 00:02:25,959
+paper candidate loses 24.5%
+
+56
+00:02:26,239 --> 00:02:30,560
+and equal weight loses 37.35%.
+
+57
+00:02:30,560 --> 00:02:32,800
+The fixed illustration with the 40% cap
+
+58
+00:02:32,800 --> 00:02:35,360
+lowers the largest holding from 55% to
+
+59
+00:02:35,360 --> 00:02:38,879
+40%. With a 25% loss in the scenario,
+
+60
+00:02:38,879 --> 00:02:40,400
+that is a trade-off I want
+
+61
+00:02:40,400 --> 00:02:42,319
+this committee to see. Only the NVIDIA
+
+62
+00:02:42,319 --> 00:02:44,800
+shock comes from the DCF. The
+
+63
+00:02:44,800 --> 00:02:47,360
+other three are scenario assumptions.
+
+64
+00:02:47,360 --> 00:02:49,840
+And as we go back up here to the top,
+
+65
+00:02:49,840 --> 00:02:51,519
+also keep in mind that we're assuming a
+
+66
+00:02:51,519 --> 00:02:54,160
+5% stress budget, and you can change
+
+67
+00:02:54,160 --> 00:02:56,959
+that right here in this app. I
+
+68
+00:02:56,959 --> 00:02:59,360
+would reopen paper admission if a
+
+69
+00:02:59,360 --> 00:03:01,519
+refreshed price clears a recalculated
+
+70
+00:03:01,519 --> 00:03:03,760
+entry ceiling. I can defend the filing
+
+71
+00:03:03,760 --> 00:03:05,519
+inference and a positive weight fits
+
+72
+00:03:05,519 --> 00:03:07,840
+the approved limits. The joint stress is
+
+73
+00:03:07,840 --> 00:03:09,599
+one illustration and the portfolio
+
+74
+00:03:09,599 --> 00:03:11,680
+estimates come from a small historical
+
+75
+00:03:11,680 --> 00:03:13,840
+sample. Before asking the committee to
+
+76
+00:03:13,840 --> 00:03:15,840
+rely on the system, I would test a wider
+
+77
+00:03:15,840 --> 00:03:17,519
+range of joint shocks, tighten
+
+78
+00:03:17,519 --> 00:03:20,000
+portfolio-wide concentration limits, and
+
+79
+00:03:20,000 --> 00:03:22,959
+test the approach prospectively. I also
+
+80
+00:03:22,959 --> 00:03:26,000
+tested a 10% loss budget and the stress
+
+81
+00:03:26,000 --> 00:03:27,519
+the stress-only weight ceiling
+
+82
+00:03:27,519 --> 00:03:29,360
+approximately doubled while the entry
+
+83
+00:03:29,360 --> 00:03:32,000
+test continued to require zero
+
+84
+00:03:32,000 --> 00:03:34,640
+admissible weight. Relaxing the risk
+
+85
+00:03:34,640 --> 00:03:36,319
+limit alone would not reverse the vote
+
+86
+00:03:36,319 --> 00:03:39,280
+at this price. My requested votes are to
+
+87
+00:03:39,280 --> 00:03:41,599
+defer the NVIDIA paper allocation at
+
+88
+00:03:41,599 --> 00:03:43,519
+this snapshot and return the system
+
+89
+00:03:43,519 --> 00:03:45,760
+for a revision before approval. Thank
+
+90
+00:03:45,760 --> 00:03:48,080
+you.
